@@ -1,0 +1,70 @@
+menu,kategori,jumlah_resep,estimasi_waktu_menit,bahan_utama,bisikan_chef
+Bakwan Sayur Renyah,Camilan & Gorengan,1,20,"tepung terigu, kol, wortel, tauge, daun bawang, ketumbar","Adonan jangan terlalu encer; minyak harus benar-benar panas agar bakwan renyah, bukan menyerap minyak."
+Martabak Telur Mini,Camilan & Gorengan,1,20,"kulit lumpia, telur, daun bawang, daging sapi cincang, bumbu kari","Tumis isian sampai kering dulu, supaya kulit lumpia tidak lembek saat digoreng."
+Perkedel Kentang,Camilan & Gorengan,1,25,"kentang, telur, seledri","Haluskan kentang selagi panas dan dinginkan sebentar sebelum dibentuk, agar tidak pecah saat digoreng."
+Pisang Goreng Crispy,Camilan & Gorengan,1,15,"pisang, tepung terigu, tepung beras, vanili",Campur sedikit tepung beras ke adonan; itu rahasia kriuk yang tahan lama.
+Ayam Bakar,Lauk Ayam,40,45,"ayam, kecap manis","Ungkep ayam dengan bumbu sampai meresap, baru dibakar sebentar sambil dioles kecap."
+Ayam Geprek,Lauk Ayam,40,30,"ayam, cabai rawit, cabai merah, tepung terigu",Ulek cabai rawit dengan bawang putih mentah dan siram minyak panas; aromanya langsung naik.
+Ayam Goreng Bumbu,Lauk Ayam,41,40,"ayam, kunyit, ketumbar, kemiri","Ungkep dengan bumbu kuning sampai airnya habis, lalu goreng sebentar saja di minyak panas."
+Ayam Goreng Tepung,Lauk Ayam,40,30,"ayam, telur, tepung terigu","Celup-guling-celup: tepung kering, air es, tepung kering lagi. Itu yang bikin kulitnya berlapis."
+Ayam Kecap,Lauk Ayam,41,30,"ayam, kecap manis, jahe",Tumis jahe sampai harum dulu; masukkan kecap di akhir supaya tidak gosong dan pahit.
+Ayam Rica-Rica,Lauk Ayam,40,35,"ayam, cabai rawit, serai, cabai merah, daun jeruk, jahe","Tumis bumbu halus sampai benar-benar matang dan minyaknya keluar, baru masukkan ayam."
+Nugget Ayam,Lauk Ayam,40,40,"ayam, telur, tepung terigu, tepung panir, wortel, tepung tapioka","Kukus adonan dulu, dinginkan di kulkas, baru dipotong dan dibalut panir; potongannya jadi rapi."
+Opor Ayam,Lauk Ayam,41,40,"ayam, santan, kemiri, daun salam, serai, ketumbar",Masak santan dengan api kecil sambil diaduk supaya tidak pecah.
+Gulai Kambing,Lauk Sapi & Kambing,40,90,"daging kambing, kunyit, serai, santan, jahe, daun jeruk","Rebus kambing dengan jahe dan daun salam dulu, buang air pertama untuk mengurangi bau prengus."
+Rendang Sapi,Lauk Sapi & Kambing,40,180,"daging sapi, santan, serai, cabai merah, lengkuas, kunyit",Kesabaran adalah bumbu utama: aduk terus dengan api kecil sampai santan mengering dan berminyak.
+Sapi Lada Hitam,Lauk Sapi & Kambing,41,30,"daging sapi, bawang bombay, kecap manis, lada hitam, saus tiram","Lada hitam ditumbuk kasar, jangan bubuk; sangrai sebentar supaya aromanya keluar."
+Sapi Teriyaki,Lauk Sapi & Kambing,40,25,"bawang bombay, daging sapi, kecap manis, saus teriyaki, saus tiram, jahe",Iris daging melawan serat dan tipis-tipis; masak cepat dengan api besar agar tetap empuk.
+Sate,Lauk Sapi & Kambing,40,60,"daging kambing, kecap manis, ketumbar, gula merah","Rendam daging dalam bumbu minimal 30 menit; oles kecap saat dibakar, bukan sebelumnya."
+Semur Daging Sapi,Lauk Sapi & Kambing,40,90,"kecap manis, daging sapi",Masak semur sehari sebelumnya; besoknya bumbunya lebih meresap.
+Tongseng Kambing,Lauk Sapi & Kambing,40,60,"daging kambing, tomat, kecap manis, serai, kol, cabai rawit",Masukkan kol dan tomat paling akhir supaya tetap segar dan tidak layu.
+Orak-Arik Telur,Lauk Telur,40,10,telur,"Masukkan telur ke wajan, diamkan sebentar, baru diaduk; teksturnya jadi lebih lembut."
+Semur Telur,Lauk Telur,40,25,"telur, kecap manis","Goreng telur rebus sebentar sampai kulitnya berkerut, bumbu semur lebih mudah menempel."
+Telur Balado,Lauk Telur,40,20,"telur, cabai merah, cabai rawit, tomat","Rebus telur, goreng sebentar, lalu baru masuk ke sambal balado yang sudah matang."
+Telur Ceplok,Lauk Telur,40,10,"telur, cabai merah, kecap manis","Minyak cukup panas dan siram minyak ke atas kuning telur; pinggirannya renyah, kuningnya tetap lembut."
+Telur Dadar,Lauk Telur,41,10,"telur, daun bawang",Kocok telur sampai berbuih dan tambahkan sedikit air; dadar jadi lebih tebal dan empuk.
+Mie Ayam,Nasi & Mie,40,40,"mie, ayam, kecap manis, jahe, daun bawang, daun salam",Minyak ayam dari kulit ayam yang ditumis bawang putih adalah kunci rasa mie ayam.
+Mie Goreng Jawa,Nasi & Mie,1,20,"mie, sawi, kol, telur, ayam, kemiri",Tumis kemiri dan bawang putih yang dihaluskan sampai harum; itu ciri khas mie Jawa.
+Nasi Goreng,Nasi & Mie,41,15,"nasi, telur, kecap manis, cabai rawit",Pakai nasi dingin sisa kemarin; nasi baru akan lembek dan menggumpal.
+Nasi Uduk Rice Cooker,Nasi & Mie,1,35,"beras, santan, serai, daun salam, daun pandan",Aduk nasi saat santan mulai menyerap agar santan rata dan tidak mengendap di bawah.
+Balado Terong Ungu,Sayur,1,20,"terong, cabai merah, tomat, terasi",Goreng terong sebentar dengan kulit menghadap minyak supaya warnanya tetap ungu.
+Cah Brokoli Bawang Putih,Sayur,1,10,"brokoli, saus tiram, tepung maizena, minyak wijen",Blansir brokoli 1 menit lalu rendam air es; warnanya tetap hijau cerah.
+Capcay Kuah Sederhana,Sayur,1,20,"wortel, sawi, kol, daging sapi, saus tiram, tepung maizena",Masukkan sayur dari yang paling keras (wortel) ke yang paling lunak (sawi).
+Sayur Asem Jakarta,Sayur,1,30,"kacang panjang, labu siam, jagung, asam jawa, cabai merah, terasi","Masukkan asam jawa di akhir; kalau terlalu awal, sayur keras-keras sulit empuk."
+Sayur Bening Bayam,Sayur,1,15,"bayam, jagung, temu kunci",Bayam dimasukkan terakhir dan jangan dipanaskan ulang terlalu lama.
+Tumis Buncis Daging Cincang,Sayur,1,15,"buncis, daging sapi cincang, saus tiram, kecap asin, cabai merah",Tumis daging sampai kering dan sedikit kecokelatan sebelum buncis masuk.
+Tumis Kangkung Terasi,Sayur,1,10,"kangkung, cabai merah, terasi, saus tiram",Api besar dan masak cepat; kangkung jangan sampai lebih dari 2 menit di wajan.
+Tumis Tauge Tahu,Sayur,1,10,"tauge, tahu, cabai merah, saus tiram, daun bawang",Tauge cukup dilayukan sebentar agar tetap renyah.
+Gulai Ikan,Seafood,40,40,"kunyit, jahe, santan, ikan, serai, daun salam",Lumuri ikan dengan jeruk nipis dan garam dulu; masukkan setelah kuah mendidih supaya tidak hancur.
+Ikan Asam Manis,Seafood,40,30,"ikan, bawang bombay, saus tomat, tomat, saus sambal, cabai merah","Goreng ikan sampai benar-benar kering, siram saus tepat sebelum disajikan."
+Ikan Bakar,Seafood,40,40,"ikan, kecap manis, jahe, kunyit, jeruk nipis, kemiri",Olesi panggangan dengan minyak dan jangan sering dibalik supaya kulit ikan tidak menempel.
+Ikan Goreng,Seafood,40,25,"ikan, kunyit, jeruk nipis",Lumuri bumbu kunyit dan diamkan 15 menit; keringkan permukaan ikan sebelum digoreng.
+Oseng Udang,Seafood,40,15,"udang, cabai merah","Udang cepat matang; begitu warnanya oranye, angkat. Terlalu lama jadi alot."
+Pepes Ikan,Seafood,40,60,"cabai merah, kemiri, ikan, kunyit, daun pisang, daun kemangi","Kukus dulu, lalu bakar sebentar di atas wajan; aroma daun pisangnya jadi keluar."
+Sarden Kaleng Tumis Pedas,Seafood,1,10,"ikan sarden kaleng, cabai rawit, tomat, jeruk nipis",Tambahkan perasan jeruk nipis di akhir untuk mengurangi rasa amis kalengan.
+Tongkol Suwir Pedas,Seafood,41,25,"ikan tongkol, cabai merah, cabai rawit, tomat",Goreng sebentar tongkol sebelum disuwir supaya lebih gurih dan tidak amis.
+Udang Asam Manis,Seafood,40,20,"udang, saus tomat, bawang bombay, saus sambal, saus tiram",Saus dikentalkan dengan larutan maizena di akhir; aduk cepat agar tidak bergerindil.
+Udang Balado,Seafood,40,20,"udang, cabai merah, cabai rawit, tomat",Sambal balado dimasak sampai minyaknya keluar baru udang masuk sebentar.
+Udang Goreng Tepung,Seafood,40,20,"udang, tepung terigu, telur",Belah punggung udang dan buang kotorannya; adonan tepung dingin bikin lebih renyah.
+Udang Saus Mentega,Seafood,40,20,"udang, mentega, bawang bombay, kecap manis, saus tiram",Masukkan mentega di akhir dengan api kecil agar tidak gosong.
+Udang Saus Padang,Seafood,40,25,"udang, cabai rawit, saus sambal, bawang bombay, saus tiram, cabai merah","Kombinasi saus sambal, saus tomat, dan saus tiram adalah dasar saus Padang rumahan."
+Udang Saus Tiram,Seafood,41,15,"udang, saus tiram, cabai merah",Tumis bawang bombay sampai layu dan sedikit karamel sebelum udang masuk.
+Bakso,Sup & Soto,40,60,"daging sapi, tepung tapioka, telur",Uleni daging dengan es batu; adonan yang dingin menghasilkan bakso kenyal.
+Soto Ayam,Sup & Soto,41,45,"ayam, serai, daun jeruk, jahe, kunyit, kemiri",Bakar atau sangrai kemiri dan kunyit sebentar sebelum dihaluskan; kuahnya lebih harum.
+Sup Ayam,Sup & Soto,41,25,"ayam, wortel, daun bawang",Rebus ayam dari air dingin dan buang busanya; kaldunya jadi bening.
+Sup Iga Sapi,Sup & Soto,40,120,"daun bawang, wortel, pala, kentang, iga sapi, tomat","Rebus iga, buang air pertama, lalu rebus lagi dengan api kecil agar kaldu bening dan iga empuk."
+Sup Kambing,Sup & Soto,40,90,"daging kambing, daun bawang, jahe, tomat, kayu manis, pala","Rempah seperti kayu manis, cengkeh, dan pala disangrai sebentar supaya aroma kambing tertutup."
+Sup Telur Tomat,Sup & Soto,1,10,"telur, tomat, daun bawang, minyak wijen",Tuang kocokan telur perlahan sambil kuah diaduk melingkar; telurnya jadi seperti pita.
+Oseng Tahu,Tahu & Tempe,40,15,"tahu, cabai rawit, cabai merah",Goreng tahu sampai kulitnya kering dulu supaya tidak hancur saat ditumis.
+Oseng Tempe,Tahu & Tempe,40,15,"tempe, cabai merah, kecap manis, cabai rawit",Tempe yang digoreng setengah kering lebih menyerap bumbu kecap.
+Pepes Tahu,Tahu & Tempe,41,30,"tahu, daun pisang, cabai merah, telur, cabai rawit",Tahu dihancurkan lalu dicampur telur supaya pepesnya padat dan tidak buyar.
+Perkedel Tahu,Tahu & Tempe,40,25,"tahu, telur, daun bawang",Peras tahu sampai airnya keluar; perkedel tidak akan pecah saat digoreng.
+Sambal Goreng,Tahu & Tempe,41,35,"kentang, cabai merah, lengkuas, daun salam, santan","Goreng kentang dan protein dulu sampai kering baru masuk ke bumbu, agar tidak hancur."
+Semur Tahu,Tahu & Tempe,40,25,"tahu, kecap manis","Goreng tahu dulu, lalu masak dalam kuah semur dengan api kecil agar bumbu meresap."
+Tahu Balado,Tahu & Tempe,1,20,"tahu, cabai merah, tomat","Goreng tahu sampai berkulit, lalu aduk cepat dengan sambal balado."
+Tahu Isi,Tahu & Tempe,40,30,"tahu, tepung terigu, wortel, daun bawang",Isian sayur jangan terlalu basah; peras dulu supaya tahu tidak meletus saat digoreng.
+Tahu Telur,Tahu & Tempe,40,20,"telur, tahu",Goreng tahu dan telur bersamaan dalam wajan kecil agar padat seperti martabak.
+Tempe Bacem,Tahu & Tempe,40,40,"tempe, gula merah, ketumbar, lengkuas, daun salam, kecap manis","Ungkep sampai airnya habis, baru goreng sebentar; manisnya jadi karamel."
+Tempe Goreng,Tahu & Tempe,40,15,tempe,Rendam tempe di air garam dan bawang putih 10 menit sebelum digoreng.
+Tempe Mendoan,Tahu & Tempe,40,15,"tempe, tepung terigu, daun bawang, ketumbar","Goreng sebentar saja, jangan sampai kering; mendoan memang setengah matang."
+Tempe Orek,Tahu & Tempe,41,20,"tempe, kecap manis, cabai merah, lengkuas","Potong tempe korek api tipis dan goreng kering, lalu baru masuk ke bumbu kecap."
