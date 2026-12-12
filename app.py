@@ -10,9 +10,11 @@ import gradio as gr
 
 pd.set_option("display.max_colwidth", 80)
 
-resep = pd.read_csv("data/resep_kulkas_bicara.csv")
-info = pd.read_csv("data/menu_info.csv")
-korpus = pd.read_csv("data/korpus_resep.csv.gz")
+# folder data boleh bernama "data" atau "Data" (Linux membedakan huruf besar/kecil)
+DATA_DIR = next((d for d in ("data", "Data", "DATA") if os.path.isdir(d)), "data")
+resep = pd.read_csv(os.path.join(DATA_DIR, "resep_kulkas_bicara.csv"))
+info = pd.read_csv(os.path.join(DATA_DIR, "menu_info.csv"))
+korpus = pd.read_csv(os.path.join(DATA_DIR, "korpus_resep.csv.gz"))
 
 """Pembersih & penyeragam nama bahan untuk Kulkas Bicara.
 
