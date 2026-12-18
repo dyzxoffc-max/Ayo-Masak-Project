@@ -10,11 +10,9 @@ import gradio as gr
 
 pd.set_option("display.max_colwidth", 80)
 
-# folder data boleh bernama "data" atau "Data" (Linux membedakan huruf besar/kecil)
-DATA_DIR = next((d for d in ("data", "Data", "DATA") if os.path.isdir(d)), "data")
-resep = pd.read_csv(os.path.join(DATA_DIR, "resep_kulkas_bicara.csv"))
-info = pd.read_csv(os.path.join(DATA_DIR, "menu_info.csv"))
-korpus = pd.read_csv(os.path.join(DATA_DIR, "korpus_resep.csv.gz"))
+resep = pd.read_csv("data/resep_kulkas_bicara.csv")
+info = pd.read_csv("data/menu_info.csv")
+korpus = pd.read_csv("data/korpus_resep.csv.gz")
 
 """Pembersih & penyeragam nama bahan untuk Kulkas Bicara.
 
@@ -1111,14 +1109,14 @@ def cari_resep_masakan(query_masakan, n=2):
 
 DATA_UJI = [
     # ---- kondisi normal: bahan jelas, ejaan baku, cukup lengkap ----
-    ("Normal", "telur, daun bawang, merica, cabai rawit", ["Telur Dadar"]),
-    ("Normal", "nasi putih, telur, kecap manis, cabai rawit, bawang putih", ["Nasi Goreng"]),
+    ("Normal", "telur, daun bawang, cabai rawit", ["Telur Dadar"]),
+    ("Normal", "nasi, telur, kecap manis, daun bawang", ["Nasi Goreng"]),
     ("Normal", "ayam, kecap manis, jahe, bawang putih", ["Ayam Kecap"]),
     ("Normal", "tempe, kecap manis, cabai merah, bawang merah", ["Tempe Orek", "Oseng Tempe"]),
-    ("Normal", "tahu, telur, daun bawang", ["Tahu Telur", "Perkedel Tahu"]),
-    ("Normal", "udang, saus tiram, cabai merah, bawang putih", ["Udang Saus Tiram"]),
+    ("Normal", "tahu, telur, kecap manis", ["Tahu Telur", "Perkedel Tahu"]),
+    ("Normal", "udang, saus tiram, bawang bombay", ["Udang Saus Tiram"]),
     ("Normal", "ayam, santan, kemiri, serai, daun salam", ["Opor Ayam"]),
-    ("Normal", "telur, cabai merah, tomat, bawang merah", ["Telur Balado"]),
+    ("Normal", "telur, cabai merah, tomat", ["Telur Balado"]),
     ("Normal", "daging sapi, bawang bombay, lada hitam, saus tiram", ["Sapi Lada Hitam"]),
     ("Normal", "ikan tongkol, cabai rawit, cabai merah, tomat", ["Tongkol Suwir Pedas"]),
     # ---- kondisi menantang: bahan minim, bahasa tidak baku, salah ketik, kombinasi jarang ----
